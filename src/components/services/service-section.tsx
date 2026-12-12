@@ -10,7 +10,7 @@ export default function ServiceSection() {
         <h2 className="text-3xl md:text-5xl text-gray-500">your brand needs to grow</h2>
       </div>  
 
-      <div className="bg-black mt-10 md:mt-20 md:rounded-sm py-6 md:py-24 px-2 md:px-12 flex flex-col gap-y-8">
+      <div className="bg-black mt-10 md:mt-20 md:rounded-sm py-10 md:py-32 px-2 md:px-12 flex flex-col gap-y-8">
         {services.map((service, idx) => (
           <ServiceCard
             key={idx}

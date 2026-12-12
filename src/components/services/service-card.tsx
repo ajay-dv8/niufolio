@@ -11,7 +11,7 @@ export default function ServiceCard({ id, image, children }: ServiceCardProps) {
   return (
     <div className="group flex justify-between">
       <div className="w-fit flex items-center gap-x-4">
-        <span className="flex w-0 items-center overflow-hidden opacity-0 transition-all duration-300 ease-out group-hover:w-14 md:group-hover:w-24 group-hover:opacity-100">
+        <span className="flex w-0 items-center overflow-hidden opacity-0 transition-all duration-300 ease-out group-hover:w-0 md:group-hover:w-24 group-hover:opacity-100">
           <Image
             alt="service-image"
             width={300}
