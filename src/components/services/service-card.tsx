@@ -17,7 +17,7 @@ export default function ServiceCard({ id, image, children }: ServiceCardProps) {
             width={300}
             height={180}
             src={image}
-            className="rounded-sm"
+            className="rounded-sm hidden md:block"
           />
         </span>
         <span className="text-3xl md:text-6xl text-semibold">{children}</span>
