@@ -60,8 +60,8 @@ export default function WhyUs() {
 
           <div className="text-gray-800 bg-gray-50 grid row-span-1 mt-2 rounded-sm px-3 py-1">
             {whyList.map((item) => (
-              <li key={item} className="text-base list-none">
-                <span className="px-1 bg-gray-600 text-gray-200 mr-2 rounded-full">
+              <li key={item} className="text-base list-none flex items-center gap-2">
+                <span className="font-bold text-gray-400">
                   +
                 </span>{" "}
                 {item}
