@@ -3,6 +3,13 @@
 import Image from "next/image";
 import MiniCard, { cardItems } from "./mini-card";
 import { useState, useEffect } from "react";
+import CountUp from "../ui/count-up";
+
+const stats = [
+  { label: "Projects delivered", value: 50, extention: "+" },
+  { label: "Client satisfaction", value: 98, extention: "%" },
+  { label: "Industry experience", value: 5, extention: "+ yrs" },
+];
 
 const whyList = [
   "Collaborative Approach",
@@ -60,17 +67,17 @@ export default function WhyUs() {
 
           <div className="text-gray-800 bg-gray-50 grid row-span-1 mt-2 rounded-sm px-3 py-1">
             {whyList.map((item) => (
-              <li key={item} className="text-base list-none flex items-center gap-2">
-                <span className="font-bold text-gray-400">
-                  +
-                </span>{" "}
-                {item}
+              <li
+                key={item}
+                className="text-base list-none flex items-center gap-2"
+              >
+                <span className="font-bold text-gray-400">+</span> {item}
               </li>
             ))}
           </div>
         </div>
 
-            {/* Second card */}
+        {/* Second card */}
         <div className="bg-gray-200 rounded-sm h-120 relative">
           <Image
             alt="image"
@@ -79,12 +86,16 @@ export default function WhyUs() {
             height={720}
             className="w-full h-full rounded-sm object-cover"
           />
-          <h3 className="absolute top-4 left-1/2 -translate-x-1/2 text-gray-100 font-semibold text-lg md:text-xl">
+          <h3 className="absolute top-4 left-1/2 -translate-x-1/2 text-gray-50 font-semibold text-lg md:text-xl">
             Niuaim
           </h3>
           <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-gray-200 text-xs md:text-sm flex flex-col items-center gap-1">
-            <h3 className="text-gray-100 font-semibold text-lg md:text-2xl">build with intent</h3>
-            <div className="text-gray-400 text-sm md:text-base font-semibold">no excess, no bs</div>
+            <h3 className="text-gray-50 font-semibold text-lg md:text-2xl">
+              Build with Intent
+            </h3>
+            <div className="text-gray-400 text-sm md:text-base font-semibold">
+              No excess, No bs
+            </div>
           </div>
         </div>
 
@@ -98,7 +109,7 @@ export default function WhyUs() {
             />
           ))}
         </div>
-        <div className="bg-gray-200 rounded-sm h-120">
+        <div className="bg-gray-200 rounded-sm h-120 relative">
           <Image
             alt="image"
             src={"/img/wall.jpeg"}
@@ -106,6 +117,31 @@ export default function WhyUs() {
             height={720}
             className="w-full h-full rounded-sm object-cover"
           />
+
+          {/* Stat */}
+          <div className="absolute inset-0 flex items-center justify-center p-4 md:p-8">
+            <div className="w-full md:w-105">
+              {stats.map((stat) => (
+                <div key={stat.label} className="border-t border-white/40 pt-3 pb-7">
+                  <p className="text-gray-700">{stat.label}</p>
+                  <div className="mt-1 flex items-start justify-between">
+                    <span className="text-5xl font-medium tracking-tight text-gray-700">
+                      <CountUp
+                        from={0}
+                        to={stat.value}
+                        separator=","
+                        direction="up"
+                        duration={1}
+                        className="count-up-text"
+                      />
+                      <span className="">{stat.extention}</span>
+                    </span>
+                    <span className="pt-2 text-gray-700">•••</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </div>
