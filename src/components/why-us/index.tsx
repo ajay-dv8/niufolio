@@ -119,7 +119,7 @@ export default function WhyUs() {
           />
 
           {/* Stat */}
-          <div className="absolute inset-0 flex items-center justify-center p-4 md:p-8">
+          <div className="absolute inset-0 flex items-center justify-center p-8 md:p-18">
             <div className="w-full md:w-105">
               {stats.map((stat) => (
                 <div key={stat.label} className="border-t border-white/40 pt-3 pb-7">
