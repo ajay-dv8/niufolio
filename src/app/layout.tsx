@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Nav from "@/components/nav";
+import 'lenis/dist/lenis.css';
+import { LenisProvider } from "@/utils/lenis-provider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,8 +27,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col overflow-x-hidden">
-        <Nav />
-        {children}</body>
+        <LenisProvider>
+          <Nav />
+          {children}
+        </LenisProvider>
+      </body>
     </html>
   );
 }
