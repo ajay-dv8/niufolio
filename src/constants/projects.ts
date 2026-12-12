@@ -5,7 +5,7 @@ export const projects = [
     image: "/projects/symliq.webp",
     year: 2025,
     type: "Agency Website",
-    href: "",
+    href: "https://symliq.com",
   },  
   {
     id: 2,
@@ -13,7 +13,7 @@ export const projects = [
     image: "/projects/ziyarn.jpeg",
     year: 2025,
     type: "Ai Solutions",
-    href: "",
+    href: "https://ziyarn.vercel.app",
   },
   {
     id: 3,
@@ -21,7 +21,7 @@ export const projects = [
     image: "/projects/inf.webp",
     year: 2025,
     type: "Agency Website",
-    href: "",
+    href: "https://infinitts.vercel.app",
   },  
   {
     id: 4,
@@ -29,6 +29,6 @@ export const projects = [
     image: "/projects/shoes.webp",
     year: 2025,
     type: "Ecommerce MVP",
-    href: "",
+    href: "https://prishoes.vercel.app",
   },  
 ]
