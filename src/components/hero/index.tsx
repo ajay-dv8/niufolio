@@ -1,5 +1,6 @@
 import { APP_INFO } from "@/constants/app-info"
 import Image from "next/image"
+import { SocialProof } from "./social-proof"
 
 export default function index() {
   return (
@@ -11,6 +12,9 @@ export default function index() {
           <p className="">We are dedicated to crafting modern</p>
           <p className="">brand identities and refined web experiences.</p>
         </div>
+      </div>
+      <div className="">
+        <SocialProof />
       </div>
 
       <div className="">

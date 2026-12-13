@@ -1,6 +1,7 @@
 import AboutSection from "@/components/about/about-section";
 import BlogSection from "@/components/blog/blog-section";
 import CaseSection from "@/components/cases/case-section";
+import Footer from "@/components/footer/footer";
 import Hero from "@/components/hero";
 import ServiceSection from "@/components/services/service-section";
 import Testimonial from "@/components/testimonials/testimonial";
@@ -16,6 +17,7 @@ export default function Home() {
      <WhyUs/>
      <Testimonial/>
      <BlogSection />
+     {/* <Footer /> */}
     </div>
   );
 }
