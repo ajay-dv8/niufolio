@@ -17,7 +17,7 @@ export default function Testimonial() {
           Don't take our word for it,
         </p>
         <p className="text-3xl md:text-5xl text-gray-500">
-          See what our clients are saying.
+          See for your self.
         </p>
       </div>
 
