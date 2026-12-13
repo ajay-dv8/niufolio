@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import MiniCard, { cardItems } from "./mini-card";
+import MiniCard, { cardItems } from "../common/mini-card";
 import { useState, useEffect } from "react";
 import CountUp from "../ui/count-up";
 
@@ -26,7 +26,7 @@ export default function WhyUs() {
     setYear(new Date().getFullYear());
   }, []);
   return (
-    <div className="px-4 md:px-28">
+    <div className="px-4 md:px-28 py-10 md:py-20">
       <div className="">
         <h2 className="text-3xl md:text-6xl text-gray-800">
           We cut through noise to create designs
