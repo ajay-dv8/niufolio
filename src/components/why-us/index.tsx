@@ -125,7 +125,7 @@ export default function WhyUs() {
                 <div key={stat.label} className="border-t border-white/40 pt-3 pb-7">
                   <p className="text-gray-700">{stat.label}</p>
                   <div className="mt-1 flex items-start justify-between">
-                    <span className="text-5xl font-medium tracking-tight text-gray-700">
+                    <span className="text-7xl font-medium tracking-tight text-gray-700">
                       <CountUp
                         from={0}
                         to={stat.value}
