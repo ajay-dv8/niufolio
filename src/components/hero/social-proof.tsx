@@ -1,5 +1,6 @@
 import { cn } from "@/lib/utils"
 import { Marquee } from "../ui/marquee"
+import Image from "next/image"
 
 const reviews = [
   {
@@ -24,8 +25,8 @@ const reviews = [
   },
   {
     id: 5,
-    name: "Jenny",
-    img: "https://avatar.vercel.sh/jenny",
+    name: "",
+    img: "/logos/fLogo.png",
   },
    {
     id: 6,
@@ -34,7 +35,8 @@ const reviews = [
   },
 ]
 
-const firstRow = reviews.slice(0, reviews.length / 2)
+// const firstRow = reviews.slice(0, reviews.length / 2)
+const firstRow = reviews
 // const secondRow = reviews.slice(reviews.length / 2)
 
 const ReviewCard = ({
@@ -54,10 +56,10 @@ const ReviewCard = ({
         "dark:border-gray-50/[.1] dark:bg-gray-50/[.10] dark:hover:bg-gray-50/[.15]"
       )}
     >
-      <div className="flex flex-row items-center gap-4">
+      <div className="flex flex-row items-center justify-center gap-4 bg-gray-300 p-3 rounded-sm">
 
-        <img className="grayscale w-8" alt="" src={img} />
-        <h3 className="text-xl font-black text-gray-500">{name}</h3>
+        <Image src={img} alt={'social-proof'} className="h-8 w-auto grayscale" width={64} height={32} />
+        <h3 className="text-2xl font-black text-gray-500">{name}</h3>
       </div>
     </figure>
   )

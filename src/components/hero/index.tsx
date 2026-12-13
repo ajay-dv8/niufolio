@@ -13,9 +13,9 @@ export default function index() {
           <p className="">brand identities and refined web experiences.</p>
         </div>
       </div>
-      <div className="">
+      {/* <div className="">
         <SocialProof />
-      </div>
+      </div> */}
 
       <div className="">
         <Image 
