@@ -14,7 +14,7 @@ export default function index() {
 
           <div className="flex items-center w-full text-base mt-4 space-x-2">
             <p className="uppercase mr-2">info@niuaim.com</p>
-            <div className="h-3 border-r border-gray-500"></div>
+            <div className="h-3 border-r border-gray-500"/>
             <p className="">+233 50 647 0919 </p>
           </div>
         </div>
