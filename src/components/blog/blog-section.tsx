@@ -1,5 +1,6 @@
 import React from "react";
 import BigCard, { SmallCard } from "./blog-section-card";
+import { blogs } from "./blog";
 
 export default function BlogSection() {
   return (
@@ -28,8 +29,14 @@ export default function BlogSection() {
         </div>
 
         <div className="col-span-2 flex gap-x-2">
-          <SmallCard />
-          <SmallCard />
+          {blogs.map((blog, idx) => (
+            <SmallCard
+              key={idx}
+              title={blog.title}
+              date={blog.date}
+              description={blog.description}
+            />
+          ))}
         </div>
       </div>
       <div className="md:hidden full flex justify-center">
