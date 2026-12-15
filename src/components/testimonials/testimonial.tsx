@@ -23,7 +23,7 @@ export default function Testimonial() {
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-0 md:px-32">
         {/* Rating */}
-        <div className="bg-gray-200 aspect-square rounded-sm col-span-1 flex flex-col justify-center items-center">
+        <div className="bg-gray-200 aspect-square rounded-lg col-span-1 flex flex-col justify-center items-center">
           <h2 className="text-7xl font-bold text-gray-800">4.9</h2>
           <span className="text-amber-500 text-7xl">*****</span>
           <p className="text-gray-500 md:text-lg">100+ reviews</p>
@@ -31,7 +31,7 @@ export default function Testimonial() {
 
         {/* Testimonials */}
         <HoverBadge text="Next" onClick={next}>
-          <div className="bg-gray-200 rounded-sm col-span-1 p-8 flex flex-col justify-between aspect-square">
+          <div className="bg-gray-200 rounded-lg col-span-1 p-8 flex flex-col justify-between aspect-square">
             <div className=" space-y-8 md:space-y-12">
               <div className="flex gap-1">
                 {testimonials.map((t, i) => (
@@ -54,7 +54,7 @@ export default function Testimonial() {
           </div>
         </HoverBadge>
 
-        <div className="bg-gray-200 rounded-sm col-span-1 aspect-square p-8">
+        <div className="bg-gray-200 rounded-lg col-span-1 aspect-square p-8">
           <div className="flex flex-col items-center gap-y-8">
             <h4 className="text-xl font-bold text-gray-500 text-center">
               NOMINATED FOR

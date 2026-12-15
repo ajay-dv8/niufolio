@@ -16,7 +16,7 @@ export default function CaseCard({
 }: CaseCardProps) {
   return (
     <div className="group">
-      <div className="group-hover:bg-gray-900 rounded-sm bg-gray-200 p-2 hover:cursor-pointer transition-colors ease-in-out duration-800">
+      <div className="group-hover:bg-gray-900 rounded-lg bg-gray-200 p-2 hover:cursor-pointer transition-colors ease-in-out duration-800">
         <HoverBadge text="View">
           <Image
             alt="project-image"

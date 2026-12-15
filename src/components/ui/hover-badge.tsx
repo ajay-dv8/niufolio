@@ -37,8 +37,8 @@ export default function HoverBadge({
 
   // Base scale: 0 = hidden, 1 = visible
   const baseScale = visible ? 1 : 0;
-  // Pressed scale: 0.85 = down, 1 = normal
-  const pressScale = pressed ? 0.85 : 1;
+  // Pressed scale: 0.50 = down, 1 = normal
+  const pressScale = pressed ? 0.50 : 1;
   const finalScale = baseScale * pressScale;
 
   const handlePointerMove = useCallback(

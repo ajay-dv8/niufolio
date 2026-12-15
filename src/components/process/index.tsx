@@ -47,7 +47,7 @@ export default function index() {
       </div>
 
       <div className="col-span-1 w-full py-0 md:py-20">
-        <div className="w-full bg-gray-200 rounded-sm p-2 space-y-2">
+        <div className="w-full bg-gray-200 rounded-lg p-2 space-y-2">
           {processes.map((process) => (
             <MiniCard
               key={process.id}

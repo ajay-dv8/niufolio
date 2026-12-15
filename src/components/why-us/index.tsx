@@ -41,7 +41,7 @@ export default function WhyUs() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-4 gap-4 py-10 md:py-20">
-        <div className="grid grid-rows-3 bg-gray-200 rounded-sm p-2">
+        <div className="grid grid-rows-3 bg-gray-200 rounded-lg p-2">
           {/* First card */}
           <div className="row-span-2 relative">
             <Image
@@ -78,13 +78,13 @@ export default function WhyUs() {
         </div>
 
         {/* Second card */}
-        <div className="bg-gray-200 rounded-sm h-120 relative">
+        <div className="bg-gray-200 rounded-lg h-120 relative">
           <Image
             alt="image"
             src={"/img/person.webp"}
             width={480}
             height={720}
-            className="w-full h-full rounded-sm object-cover"
+            className="w-full h-full rounded-lg object-cover"
           />
           <h3 className="absolute top-4 left-1/2 -translate-x-1/2 text-gray-50 font-semibold text-lg md:text-xl">
             Niuaim
@@ -99,7 +99,7 @@ export default function WhyUs() {
           </div>
         </div>
 
-        <div className="flex flex-col justify-center bg-gray-200 rounded-sm h-104 md:h-120 p-2 space-y-2.5">
+        <div className="flex flex-col justify-center bg-gray-200 rounded-lg h-104 md:h-120 p-2 space-y-2.5">
           {cardItems.map((item, idx) => (
             <MiniCard
               key={idx}
@@ -109,13 +109,13 @@ export default function WhyUs() {
             />
           ))}
         </div>
-        <div className="bg-gray-200 rounded-sm h-120 relative">
+        <div className="bg-gray-200 rounded-lg h-120 relative">
           <Image
             alt="image"
             src={"/img/wall.jpeg"}
             width={480}
             height={720}
-            className="w-full h-full rounded-sm object-cover"
+            className="w-full h-full rounded-lg object-cover"
           />
 
           {/* Stat */}

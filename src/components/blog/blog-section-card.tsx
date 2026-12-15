@@ -10,7 +10,7 @@ interface cardProps {
 export default function BigCard() {
   return (
     <div className="group">
-      <div className='w-full p-2 bg-gray-200 rounded-sm group-hover:bg-gray-900 hover:cursor-pointer transition-colors ease-in-out duration-900'>
+      <div className='w-full p-2 bg-gray-200 rounded-lg group-hover:bg-gray-900 hover:cursor-pointer transition-colors ease-in-out duration-900'>
       <Image
         alt='blog section card'
         width={480}
@@ -27,7 +27,7 @@ export default function BigCard() {
 export function SmallCard() {
   return (
     <div className="w-full group h-fit">
-      <div className='w-full p-2 rounded-sm bg-gray-200 group-hover:bg-gray-900 hover:cursor-pointer transition-colors ease-in-out duration-900 mb-2 md:mb-0'>
+      <div className='w-full p-2 rounded-lg bg-gray-200 group-hover:bg-gray-900 hover:cursor-pointer transition-colors ease-in-out duration-900 mb-2 md:mb-0'>
       <Image
         alt='blog section card'
         width={480}
