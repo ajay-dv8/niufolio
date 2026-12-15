@@ -24,7 +24,7 @@ export default function BigCard() {
 }
 
 
-export function SmallCard() {
+export function SmallCard({ date, title, description }: cardProps) {
   return (
     <div className="w-full group h-fit">
       <div className='w-full p-2 rounded-lg bg-gray-200 group-hover:bg-gray-900 hover:cursor-pointer transition-colors ease-in-out duration-900 mb-2 md:mb-0'>
@@ -38,9 +38,9 @@ export function SmallCard() {
       </div>
 
       <div className="p-0 md:p-3">
-        <p className="text-gray-500 text-sm">date</p>
-        <h4 className="md:text-xl text-gray-800">title</h4>
-        <p className="text-sm md:text-base text-gray-600">description</p>
+        <p className="text-gray-500 text-sm">{date}</p>
+        <h4 className="md:text-xl text-gray-800 mt-2">{title}</h4>
+        <p className="text-sm md:text-base text-gray-600 mt-1">{description}</p>
       </div>
     </div>
     
