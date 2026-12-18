@@ -1,17 +1,18 @@
 "use client";
 
-import CinematicFooter from "./footer";
+import { APP_INFO } from "@/constants/app-info";
+import { CinematicFooter } from "./motion-footer";
 
 export default function Footer() {
   return (
-    <div className="relative w-full bg-background] min-h-screen font-sans selection:bg-white/20 overflow-x-hidden">
+    <div className="relative w-full bg-background min-h-screen font-sans selection:bg-white/20 overflow-x-hidden">
 
       {/* 
         MAIN CONTENT AREA 
         We use a high z-index and minimum height to allow the user 
         to scroll down and reveal the footer securely underneath.
       */}
-      <main className="relative z-10 w-full min-h-[120vh] bg-background flex flex-col items-center justify-center text-white border-b border-white/10 shadow-m] rounded-b-3xl">
+      {/* <main className="relative z-10 w-full min-h-[120vh] bg-background flex flex-col items-center justify-center text-white border-b border-white/10 shadow-m] rounded-b-3xl">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_center,rgba(255,255,255,0.03)_0%,transparent_60%)] pointer-events-none" />
         
         <h1 className="text-4xl md:text-5xl font-light tracking-[0.2em] text-neutral-400 mb-8 uppercase text-center px-4">
@@ -19,10 +20,18 @@ export default function Footer() {
         </h1>
         
         <div className="w-[1px] h-32 bg-gradient-to-b from-neutral-400 to-transparent" />
-      </main>
+      </main> */}
 
       {/* The Cinematic Footer is injected here */}
-      <CinematicFooter />
+      <CinematicFooter 
+        appName={APP_INFO.name}
+        >
+          <div>
+            <h1 className="text-7xl">bb</h1>
+          </div>
+        </CinematicFooter>
+      
+
       
     </div>
   );
