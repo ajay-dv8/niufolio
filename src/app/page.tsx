@@ -21,7 +21,7 @@ export default function Home() {
      <Testimonial/>
      <Faq/>
      <BlogSection />
-     {/* <Footer /> */}
+     <Footer />
     </div>
   );
 }
