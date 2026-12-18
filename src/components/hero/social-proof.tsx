@@ -30,8 +30,8 @@ const reviews = [
   },
    {
     id: 6,
-    name: "Ziyarn",
-    img: "/logos/ziyarn.png",
+    name: "",
+    img: "/logos/up.jpg",
   },
 ]
 
@@ -49,17 +49,16 @@ const ReviewCard = ({
   return (
     <figure
       className={cn(
-        "relative h-full w-64 cursor-pointer overflow-hidden rounded-xl border p-4",
+        "relative h-full w-52 cursor-pointer overflow-hidden rounded-xl border p-4",
         // light styles
         "border-gray-950/[.1] bg-gray-950/[.01] hover:bg-gray-950/[.05]",
         // dark styles
         "dark:border-gray-50/[.1] dark:bg-gray-50/[.10] dark:hover:bg-gray-50/[.15]"
       )}
     >
-      <div className="flex flex-row items-center justify-center gap-4 bg-gray-300 p-3 rounded-sm">
-
-        <Image src={img} alt={'social-proof'} className="h-8 w-auto grayscale" width={64} height={32} />
-        <h3 className="text-2xl font-black text-gray-500">{name}</h3>
+      <div className="flex flex-row items-center justify-center gap-2 p-3 rounded-sm">
+        <Image src={img} alt={'social-proof'} width={52} height={32} className="h-8 w-auto grayscale" />
+        <h3 className="text-2xl font-black text-gray-400 uppercase">{name}</h3>
       </div>
     </figure>
   )
