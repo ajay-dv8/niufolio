@@ -11,7 +11,7 @@ type AccordionContextType = {
 const AccordionContext = createContext<AccordionContextType | null>(null);
 
 interface AccordionProps {
-  id: string;
+  id: string | number | any;
   lIcon?: React.ReactNode | string;
   title: string;
   rIcon?: React.ReactNode | string;
@@ -58,7 +58,7 @@ export default function Accordion({
         onClick={() => context.setOpenId(isOpen ? null : id)}
         className="title-div flex w-full justify-between items-center cursor-pointer text-left bg-transparent group"
       >
-        <div className="flex items-center gap-x-4 text-xl text-gray-700 font-semibold">
+        <div className="flex items-center gap-x-4 md:text-xl text-gray-700 font-semibold">
           <span className="">{lIcon}</span>
           <span className="">{title}</span>
         </div>
