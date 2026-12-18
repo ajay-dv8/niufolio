@@ -32,8 +32,7 @@ interface FooterProps {
 export function CinematicFooter({ appName, children }: FooterProps) {
   const wrapperRef = useRef<HTMLDivElement>(null);
   const giantTextRef = useRef<HTMLDivElement>(null);
-  const headingRef = useRef<HTMLHeadingElement>(null);
-  const linksRef = useRef<HTMLDivElement>(null);
+  const contentRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -59,20 +58,18 @@ export function CinematicFooter({ appName, children }: FooterProps) {
         }
       );
 
-      // Staggered Content Reveal
+      // Content Reveal
       gsap.fromTo(
-        [headingRef.current, linksRef.current],
+        contentRef.current,
         { y: 50, opacity: 0 },
         {
           y: 0,
           opacity: 1,
-          stagger: 0.15,
           ease: "power3.out",
           scrollTrigger: {
             trigger: wrapperRef.current,
-            start: "top 40%",
-            end: "bottom bottom",
-            scrub: 1,
+            start: "top 80%",
+            once: true,
           },
         }
       );
@@ -123,7 +120,7 @@ export function CinematicFooter({ appName, children }: FooterProps) {
           </div>
 
           {/* 2. Main Center Content */}
-          <div className="relative z-10 flex flex-1 flex-col items-center justify-center px-6 mt-20 w-full max-w-5xl mx-auto">
+          <div ref={contentRef} className="relative z-10 flex flex-1 flex-col items-center justify-center px-6 mt-20 w-full max-w-5xl mx-auto">
             {/* <h2
               ref={headingRef}
               className="text-5xl md:text-8xl font-black footer-text-glow tracking-tighter mb-12 text-center"
@@ -162,7 +159,7 @@ export function CinematicFooter({ appName, children }: FooterProps) {
 
             {/*  */}
 
-            {/* {children} */}
+            {children}
           </div>
 
           {/* 3. Bottom Bar / Credits */}
