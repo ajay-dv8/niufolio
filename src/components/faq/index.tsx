@@ -71,7 +71,7 @@ export default function index() {
                 title={faq.question}
                 rIcon={"+"}
               >
-                <p className="text-gray-500">{faq.answer}</p>
+                <p className="text-sm md:text-base text-gray-500">{faq.answer}</p>
               </Accordion>
             ))}
           </AccordionGroup>
