@@ -36,6 +36,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <LenisProvider>
           <Nav />
           {children}
+           <div
+            aria-hidden="true"
+            className="pointer-events-none fixed inset-0 z-[9999] bg-[url('/img/noise.png')] opacity-[0.08]"
+          />
         </LenisProvider>
       </body>
     </html>
