@@ -52,7 +52,7 @@ export default function index() {
           <span className="">Answers to common questions</span>
         </h2>
 
-        <div className="mt-12">
+        <div className="mt-12 hidden md:block">
           <Button 
             text="Contact us" 
             className="font-bold px-8"
@@ -77,6 +77,13 @@ export default function index() {
           </AccordionGroup>
         </div>
       </div>
+
+        <div className="flex justify-center mt-4 md:hidden">
+          <Button 
+            text="Contact us" 
+            className="font-bold px-8"
+          />
+        </div>
     </div>
   );
 }
