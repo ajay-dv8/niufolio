@@ -34,7 +34,7 @@ export default function Newsletter() {
         ) : (
           <form
             onSubmit={submit}
-            className="w-[28rem] flex flex-col gap-3"
+            className="w-md flex flex-col gap-3"
           >
             <label className="sr-only" htmlFor="newsletter-email">
               Email address
