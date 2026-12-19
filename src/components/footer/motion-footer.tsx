@@ -119,46 +119,8 @@ export function CinematicFooter({ appName, children }: FooterProps) {
             </div>
           </div>
 
-          {/* 2. Main Center Content */}
-          <div ref={contentRef} className="relative z-10 flex flex-1 flex-col items-center justify-center px-6 mt-20 w-full max-w-5xl mx-auto">
-            {/* <h2
-              ref={headingRef}
-              className="text-5xl md:text-8xl font-black footer-text-glow tracking-tighter mb-12 text-center"
-            >
-              Ready to begin?
-            </h2>
-
-            
-            <div ref={linksRef} className="flex flex-col items-center gap-6 w-full">
-              
-              <div className="flex flex-wrap justify-center gap-4 w-full">
-                <MagneticButton as="a" href="#" className="footer-glass-pill px-10 py-5 rounded-full text-foreground font-bold text-sm md:text-base flex items-center gap-3 group">
-                  
-                  Download iOS
-                </MagneticButton>
-                
-                <MagneticButton as="a" href="#" className="footer-glass-pill px-10 py-5 rounded-full text-foreground font-bold text-sm md:text-base flex items-center gap-3 group">
-                  
-                  Download Android
-                </MagneticButton>
-              </div>
-
-              
-              <div className="flex flex-wrap justify-center gap-3 md:gap-6 w-full mt-2">
-                <MagneticButton as="a" href="#" className="footer-glass-pill px-6 py-3 rounded-full text-muted-foreground font-medium text-xs md:text-sm hover:text-foreground">
-                  Privacy Policy
-                </MagneticButton>
-                <MagneticButton as="a" href="#" className="footer-glass-pill px-6 py-3 rounded-full text-muted-foreground font-medium text-xs md:text-sm hover:text-foreground">
-                  Terms of Service
-                </MagneticButton>
-                <MagneticButton as="a" href="#" className="footer-glass-pill px-6 py-3 rounded-full text-muted-foreground font-medium text-xs md:text-sm hover:text-foreground">
-                  Support
-                </MagneticButton>
-              </div>
-            </div> */}
-
-            {/*  */}
-
+          {/* 2. Main Center Content :TODO - Style here */}
+          <div ref={contentRef} className="relative z-10 w-full">
             {children}
           </div>
 
@@ -166,8 +128,8 @@ export function CinematicFooter({ appName, children }: FooterProps) {
           <div className="relative z-20 w-full pb-8 px-6 md:px-12 flex flex-col md:flex-row items-center justify-between gap-6">
             
             {/* Copyright */}
-            <div className="text-muted-foreground text-[10px] md:text-xs tracking-widest uppercase order-2 md:order-1">
-              © 2026 niuaim. All rights reserved.
+            <div className="text-muted-foreground text-[10px] md:text-xs tracking-widest order-2 md:order-1">
+              © 2026 Niuaim. All rights reserved.
             </div>
 
             {/* Back to top */}

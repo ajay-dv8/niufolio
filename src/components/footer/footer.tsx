@@ -2,11 +2,53 @@
 
 import { APP_INFO } from "@/constants/app-info";
 import { CinematicFooter } from "./motion-footer";
+import Newsletter from "../contact/newsletter";
+
+const navList = [
+  {
+    label: "Home",
+    link: "",
+  },
+  {
+    label: "About",
+    link: "",
+  },
+  {
+    label: "Project",
+    link: "",
+  },
+  {
+    label: "Services",
+    link: "",
+  },
+  {
+    label: "Blog",
+    link: "",
+  },
+  {
+    label: "Contact",
+    link: "",
+  },
+];
+
+const socials = [
+    {
+    label: "LinkedIn",
+    link: "",
+  },
+  {
+    label: "Twitter/X",
+    link: "",
+  },
+  {
+    label: "Instagram",
+    link: "",
+  },
+]
 
 export default function Footer() {
   return (
     <div className="relative w-full bg-background min-h-screen font-sans selection:bg-white/20 overflow-x-hidden">
-
       {/* 
         MAIN CONTENT AREA 
         We use a high z-index and minimum height to allow the user 
@@ -23,16 +65,51 @@ export default function Footer() {
       </main> */}
 
       {/* The Cinematic Footer is injected here */}
-      <CinematicFooter 
-        appName={APP_INFO.name}
-        >
-          <div>
-            <h1 className="text-7xl">bb</h1>
-          </div>
-        </CinematicFooter>
-      
+      <CinematicFooter appName={APP_INFO.name}>
+        <div className="pt-48 px-4 md:px-40 h-full flex flex-col justify-end items-between">
+          <div className="flex justify-between">
+            <div className="">
+              <h3 className="text-3xl font-bold">
+                Software doesn't need to be complicated
+              </h3>
+              <p className="text-lg max-w-[32rem] mt-4 text-gray-300">
+                Whether you’re building a brand, designing a product, or simply
+                want to explore an idea, we’d love to hear from you.
+              </p>
+            </div>
 
-      
+            <div className="">
+              <Newsletter />
+            </div>
+          </div>
+
+          {/* Footer */}
+          <div className="flex justify-between items-end mt-48">
+            <ul className="">
+              {navList.map((list, idx) => (
+                  <li key={idx} className="">{list.label}</li>
+              ))}
+            </ul>
+
+            <ul className="">
+              {socials.map((social, idx) => (
+                  <li key={idx} className="">{social.label}</li>
+              ))}
+            </ul>
+
+            <ul className="">
+              <li className="">Trems</li>
+              <li className="">Privacy Policy</li>
+              <li className="">404</li>
+            </ul>
+
+            <ul className="">
+              <li className="">Location</li>
+              <li className="">+233 50 647 0919</li>
+            </ul>
+          </div>
+        </div>
+      </CinematicFooter>
     </div>
   );
 }
