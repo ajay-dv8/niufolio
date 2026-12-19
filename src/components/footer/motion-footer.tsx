@@ -106,7 +106,7 @@ export function CinematicFooter({ appName, children }: FooterProps) {
           {/* Giant background text */}
           <div
             ref={giantTextRef}
-            className="footer-giant-bg-text absolute bottom-[-5vh] left-1/2 -translate-x-1/2 whitespace-nowrap z-0 pointer-events-none select-none uppercase"
+            className="footer-giant-bg-text absolute bottom-[-3vh] left-1/2 -translate-x-1/2 whitespace-nowrap z-0 pointer-events-none select-none uppercase"
           >
             {appName}
           </div>
@@ -125,7 +125,7 @@ export function CinematicFooter({ appName, children }: FooterProps) {
           </div>
 
           {/* 3. Bottom Bar / Credits */}
-          <div className="relative z-20 w-full pb-8 px-6 md:px-12 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="relative z-20 w-full pb-8 px-6 md:px-12 flex items-center justify-between gap-6">
             
             {/* Copyright */}
             <div className="text-muted-foreground text-[10px] md:text-xs tracking-widest order-2 md:order-1">

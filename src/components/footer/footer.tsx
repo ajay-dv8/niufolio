@@ -66,13 +66,13 @@ export default function Footer() {
 
       {/* The Cinematic Footer is injected here */}
       <CinematicFooter appName={APP_INFO.name}>
-        <div className="pt-48 px-4 md:px-40 h-full flex flex-col justify-end items-between">
-          <div className="flex justify-between">
+        <div className="pt-28 md:pt-48 px-4 md:px-40 h-full flex flex-col justify-end items-between">
+          <div className="flex flex-col md:flex-row  justify-between">
             <div className="">
-              <h3 className="text-3xl font-bold">
+              <h3 className="text-xl md:*:text-3xl font-bold">
                 Software doesn't need to be complicated
               </h3>
-              <p className="text-lg max-w-[32rem] mt-4 text-gray-300">
+              <p className="md:text-lg max-w-[32rem] mt-2 md:mt-4 text-gray-300">
                 Whether you’re building a brand, designing a product, or simply
                 want to explore an idea, we’d love to hear from you.
               </p>
@@ -84,20 +84,20 @@ export default function Footer() {
           </div>
 
           {/* Footer */}
-          <div className="flex justify-between items-end mt-48">
+          <div className="flex justify-between items-end mt-10 md:mt-48">
             <ul className="">
               {navList.map((list, idx) => (
                   <li key={idx} className="">{list.label}</li>
               ))}
             </ul>
 
-            <ul className="">
+            <ul className="hidden md:block">
               {socials.map((social, idx) => (
                   <li key={idx} className="">{social.label}</li>
               ))}
             </ul>
 
-            <ul className="">
+            <ul className="hidden md:block">
               <li className="">Trems</li>
               <li className="">Privacy Policy</li>
               <li className="">404</li>

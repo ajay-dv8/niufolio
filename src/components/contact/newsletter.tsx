@@ -19,7 +19,7 @@ export default function Newsletter() {
   return (
     <section className="w-full flex items-center justify-center">
       <div className="w-full">
-        <h3 className="text-xl font-bold tracking-tight text-white md:text-xl mb-4">
+        <h3 className="font-bold tracking-tight text-white md:text-xl mb-4 mt-8 md:mt-0">
          Subscribe To Our Newsletter
         </h3>
 
@@ -34,7 +34,7 @@ export default function Newsletter() {
         ) : (
           <form
             onSubmit={submit}
-            className="w-md flex flex-col gap-3"
+            className="md:w-md flex flex-col gap-3"
           >
             <label className="sr-only" htmlFor="newsletter-email">
               Email address

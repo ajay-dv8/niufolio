@@ -101,7 +101,7 @@ export const STYLES = `
   letter-spacing: -0.05em;
   color: transparent;
   -webkit-text-stroke: 1px color-mix(in oklch, var(--foreground) 5%, transparent);
-  background: linear-gradient(180deg, color-mix(in oklch, var(--foreground) 10%, transparent) 0%, transparent 60%);
+  background: linear-gradient(180deg, color-mix(in oklch, var(--foreground) 30%, transparent) 0%, transparent 60%);
   -webkit-background-clip: text;
   background-clip: text;
 }
