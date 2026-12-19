@@ -38,7 +38,7 @@ export default function index() {
           <span className="text-gray-500"> precision and creativity.</span>
         </h2>
 
-        <div className="mt-12">
+        <div className="mt-6 md:mt-12 hidden md:block">
           <Button 
             text="Let's talk" 
             className="font-bold px-8"
@@ -54,11 +54,17 @@ export default function index() {
               id={process.id}
               title={process.title}
               description={process.description}
-              className="space-y-3 space-x-6 px-6"
+              className="space-y-2 md:space-y-3 space-x-6 px-2 md:px-6"
             />
           ))}
         </div>
       </div>
+       <div className="w-full flex justify-center mt-2 md:mt-12 md:hidden">
+          <Button 
+            text="Let's talk" 
+            className="font-bold px-8"
+          />
+        </div>
       
     </div>
   )

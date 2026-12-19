@@ -43,7 +43,7 @@ export default function MiniCard({
   return (
     <div
       className={cn(
-        "flex flex-col justify-between p-4 bg-gray-50 rounded-sm h-full",
+        "flex flex-col justify-between p-2 md:p-4 bg-gray-50 rounded-sm h-full",
         className,
       )}
     >
